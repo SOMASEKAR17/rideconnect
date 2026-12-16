@@ -1,0 +1,31 @@
+offer_id,driver_id,origin,destination,departure,distance_km,seats_offered,vehicle,trip_cost_inr
+O001,U010,VIT Main Gate,Chennai Airport,2027-01-10T13:45,137.5,2,car,897
+O002,U011,VIT Main Gate,Chennai Central,2027-01-11T02:30,152.5,4,car,1173
+O003,U004,VIT Main Gate,Vellore New Bus Stand,2027-01-10T04:45,5.4,4,car,42
+O004,U003,VIT Main Gate,Chennai Central,2027-01-10T20:30,152.5,4,car,1194
+O005,U014,VIT Main Gate,Bengaluru Majestic,2027-01-08T10:15,214.6,3,car,1533
+O006,U001,VIT Main Gate,Chennai Central,2027-01-10T10:15,152.5,4,car,1199
+O007,U002,VIT Main Gate,Bengaluru Majestic,2027-01-11T06:15,214.6,2,car,1573
+O008,U003,VIT Main Gate,Green Circle,2027-01-09T23:15,4.7,3,car,36
+O009,U001,VIT Main Gate,Chennai Airport,2027-01-09T23:45,137.5,1,car,1001
+O010,U010,VIT Main Gate,Chennai Airport,2027-01-09T06:45,137.5,3,car,1006
+O011,U004,VIT Main Gate,Bengaluru Majestic,2027-01-09T01:15,214.6,2,car,1505
+O012,U008,VIT Main Gate,Vellore New Bus Stand,2027-01-09T20:15,5.4,4,car,40
+O013,U011,VIT Main Gate,Green Circle,2027-01-08T16:30,4.7,1,car,33
+O014,U014,VIT Main Gate,Chennai Airport,2027-01-10T03:30,137.5,2,car,1063
+O015,U009,VIT Main Gate,Bengaluru Majestic,2027-01-10T01:45,214.6,3,car,1672
+O016,U014,VIT Main Gate,Tirupati,2027-01-08T20:00,98.4,4,car,769
+O017,U002,VIT Main Gate,Chennai Airport,2027-01-09T00:30,137.5,3,car,1085
+O018,U002,VIT Main Gate,CMC Hospital,2027-01-10T23:15,6.8,3,car,52
+O019,U006,VIT Main Gate,Bengaluru Majestic,2027-01-08T09:45,214.6,3,car,1400
+O020,U008,VIT Main Gate,Green Circle,2027-01-09T03:30,4.7,3,car,37
+O021,U012,VIT Main Gate,Chennai Central,2027-01-10T18:30,152.5,4,car,1157
+O022,U011,VIT Main Gate,Chennai Central,2027-01-09T07:45,152.5,4,car,1208
+O023,U008,VIT Main Gate,CMC Hospital,2027-01-10T20:30,6.8,2,car,46
+O024,U012,VIT Main Gate,Vellore Fort,2027-01-08T15:00,7.6,1,bike,58
+O025,U008,VIT Main Gate,CMC Hospital,2027-01-10T14:15,6.8,1,car,53
+O026,U010,VIT Main Gate,Tirupati,2027-01-10T18:00,98.4,1,car,671
+O027,U002,VIT Main Gate,Chennai Central,2027-01-10T10:45,152.5,3,car,1217
+O028,U014,VIT Main Gate,CMC Hospital,2027-01-09T00:45,6.8,3,car,46
+O029,U005,VIT Main Gate,Green Circle,2027-01-08T22:45,4.7,2,car,35
+O030,U006,VIT Main Gate,Bengaluru Majestic,2027-01-10T07:15,214.6,3,car,1426

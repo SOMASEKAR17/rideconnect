@@ -1,0 +1,61 @@
+request_id,rider_id,pickup,drop,wanted_departure,seats_needed,max_wait_min
+R001,U021,VIT Main Gate,CMC Hospital,2027-01-09T00:30,1,15
+R002,U030,VIT Main Gate,CMC Hospital,2027-01-10T20:30,2,60
+R003,U016,VIT Main Gate,CMC Hospital,2027-01-09T00:30,1,30
+R004,U034,VIT Main Gate,Chennai Airport,2027-01-09T07:00,1,15
+R005,U022,VIT Main Gate,Tirupati,2027-01-08T20:00,1,60
+R006,U016,VIT Main Gate,Tirupati,2027-01-08T20:15,1,15
+R007,U030,VIT Main Gate,Bengaluru Majestic,2027-01-10T07:30,1,45
+R008,U027,VIT Main Gate,Chennai Central,2027-01-10T17:45,1,30
+R009,U038,VIT Main Gate,Chennai Central,2027-01-10T21:30,1,60
+R010,U025,VIT Main Gate,Chennai Central,2027-01-10T21:30,1,45
+R011,U016,VIT Main Gate,CMC Hospital,2027-01-10T14:30,1,45
+R012,U028,VIT Main Gate,Chennai Airport,2027-01-10T00:45,1,45
+R013,U016,VIT Main Gate,Bengaluru Majestic,2027-01-10T01:15,1,45
+R014,U036,VIT Main Gate,Chennai Airport,2027-01-09T00:30,1,60
+R015,U020,VIT Main Gate,Chennai Central,2027-01-10T18:45,1,45
+R016,U017,VIT Main Gate,Chennai Airport,2027-01-09T06:15,1,45
+R017,U031,VIT Main Gate,Chennai Central,2027-01-09T07:30,1,15
+R018,U028,VIT Main Gate,Tirupati,2027-01-10T18:30,1,60
+R019,U021,VIT Main Gate,Chennai Airport,2027-01-10T03:45,1,30
+R020,U031,VIT Main Gate,Green Circle,2027-01-09T23:45,1,15
+R021,U022,VIT Main Gate,Green Circle,2027-01-08T23:15,1,45
+R022,U039,VIT Main Gate,Tirupati,2027-01-08T19:15,1,60
+R023,U019,VIT Main Gate,Chennai Airport,2027-01-10T00:00,1,30
+R024,U038,VIT Main Gate,CMC Hospital,2027-01-10T23:30,1,30
+R025,U039,VIT Main Gate,Green Circle,2027-01-08T23:00,1,45
+R026,U021,VIT Main Gate,Bengaluru Majestic,2027-01-08T10:00,1,60
+R027,U025,VIT Main Gate,Chennai Central,2027-01-10T19:30,1,15
+R028,U021,VIT Main Gate,Green Circle,2027-01-09T02:45,1,30
+R029,U018,VIT Main Gate,Chennai Central,2027-01-09T07:15,1,15
+R030,U036,VIT Main Gate,Chennai Central,2027-01-09T07:15,2,15
+R031,U026,VIT Main Gate,Green Circle,2027-01-09T02:45,1,60
+R032,U021,VIT Main Gate,Chennai Central,2027-01-11T03:00,1,60
+R033,U023,VIT Main Gate,Chennai Central,2027-01-11T03:30,1,30
+R034,U029,VIT Main Gate,Bengaluru Majestic,2027-01-10T02:45,2,60
+R035,U015,VIT Main Gate,Chennai Airport,2027-01-10T13:30,1,30
+R036,U035,VIT Main Gate,Bengaluru Majestic,2027-01-09T00:45,1,30
+R037,U023,VIT Main Gate,Chennai Central,2027-01-10T18:30,1,30
+R038,U023,VIT Main Gate,Chennai Central,2027-01-10T19:45,2,30
+R039,U029,VIT Main Gate,CMC Hospital,2027-01-10T23:00,1,60
+R040,U028,VIT Main Gate,Chennai Central,2027-01-09T08:00,1,30
+R041,U040,VIT Main Gate,Bengaluru Majestic,2027-01-11T07:15,2,60
+R042,U020,VIT Main Gate,Vellore New Bus Stand,2027-01-09T20:00,2,60
+R043,U034,VIT Main Gate,Chennai Central,2027-01-10T19:00,2,60
+R044,U023,VIT Main Gate,Chennai Central,2027-01-10T10:30,1,60
+R045,U035,VIT Main Gate,Chennai Airport,2027-01-10T02:45,1,60
+R046,U035,VIT Main Gate,Chennai Airport,2027-01-09T00:30,2,45
+R047,U022,VIT Main Gate,CMC Hospital,2027-01-10T22:30,1,45
+R048,U022,VIT Main Gate,Bengaluru Majestic,2027-01-09T01:30,2,30
+R049,U026,VIT Main Gate,Chennai Central,2027-01-10T20:30,1,45
+R050,U024,VIT Main Gate,Tirupati,2027-01-10T17:30,1,15
+R051,U034,VIT Main Gate,Vellore New Bus Stand,2027-01-10T04:45,1,30
+R052,U037,VIT Main Gate,CMC Hospital,2027-01-10T20:15,1,60
+R053,U016,VIT Main Gate,CMC Hospital,2027-01-10T20:45,1,30
+R054,U038,VIT Main Gate,Tirupati,2027-01-08T21:00,1,60
+R055,U020,VIT Main Gate,Bengaluru Majestic,2027-01-08T09:45,2,60
+R056,U031,VIT Main Gate,Bengaluru Majestic,2027-01-10T01:15,1,30
+R057,U020,VIT Main Gate,Chennai Airport,2027-01-09T01:00,2,60
+R058,U030,VIT Main Gate,Chennai Airport,2027-01-09T06:30,1,30
+R059,U022,VIT Main Gate,CMC Hospital,2027-01-10T13:45,1,15
+R060,U015,VIT Main Gate,Chennai Airport,2027-01-10T03:15,1,30
