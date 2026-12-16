@@ -2,7 +2,7 @@
 
 Peer-to-peer ride sharing for the VIT Vellore campus. Students and staff who are already driving somewhere (home, the railway station, the airport, the hospital) offer their empty seats, and others going the same way book a seat and split the trip cost. Think of it as Uber without the fleet: every driver is a verified member of the campus.
 
-BCSE301P Software Engineering Lab - team project.
+BCSE301P Software Engineering Lab - solo project.
 
 | | |
 |---|---|
@@ -12,14 +12,9 @@ BCSE301P Software Engineering Lab - team project.
 | Faculty | Prof Anil Kumar K, SCOPE |
 | Process model | Feature-Driven Development (FDD), 2-week iterations |
 
-## Team
+## Developer
 
-| Member | Reg. No | Role (Exp 1-3) |
-|---|---|---|
-| Somasekar Naidu L | 24BCE0912 | _to be filled_ |
-| _member 2_ | | |
-| _member 3_ | | |
-| _member 4_ | | |
+Solo project by Somasekar Naidu L (24BCE0912), who holds every role: product owner, architect, quality lead and repository owner.
 
 ## Main features (semester scope)
 
