@@ -1,4 +1,4 @@
-# PeerRide
+# RideConnect
 
 Peer-to-peer ride sharing for the VIT Vellore campus. Students and staff who are already driving somewhere (home, the railway station, the airport, the hospital) offer their empty seats, and others going the same way book a seat and split the trip cost. Think of it as Uber without the fleet: every driver is a verified member of the campus.
 
@@ -36,16 +36,16 @@ Out of scope this semester: surge pricing, commercial drivers, insurance claims.
 ## Repository layout
 
 ```
-peerride/
+rideconnect/
 ├── README.md
 ├── data/                          sample dataset and generator script
 └── docs/
     ├── exp1-process-model.md      Experiment 1 report (Markdown)
     └── exp1-process-model/
         ├── exp1-process-model.docx
+        ├── rideconnect-exp1-tables.xlsx   all tables and the bar chart (Google Sheets export)
         ├── decision-matrix.xlsx
-        ├── figures/               PNG exports of the diagrams
-        └── excalidraw/            editable .excalidraw sources
+        └── screenshots/           desktop screenshots used in the report
 ```
 
 Later experiments will add `docs/exp2-wbs/` to `docs/exp10-ui/`, `src/` and `tests/`.
@@ -56,6 +56,6 @@ Later experiments will add `docs/exp2-wbs/` to `docs/exp10-ui/`, `src/` and `tes
 |---|---|---|
 | 1 | Process model selection | `exp1-final` |
 
-## Opening the diagrams
+## Tables and chart
 
-The `.excalidraw` files open at https://excalidraw.com (menu > Open). The PNGs in `figures/` are the exported versions used in the report.
+All tables for Experiment 1 and the weighted-score bar chart were made in Google Sheets. `rideconnect-exp1-tables.xlsx` is a copy of that spreadsheet; the decision matrix uses formulas, so changing a weight or score updates the result.
