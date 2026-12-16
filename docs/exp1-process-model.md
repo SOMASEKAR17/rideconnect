@@ -22,15 +22,15 @@ Experiment 1 of 10 - Analysis and identification of suitable process models. Lab
 
 ## 2. Aim
 
-To analyse the characteristics of our team project, RideConnect, and select the most suitable software process model for it, with a written justification backed by a weighted decision matrix.
+To analyse the characteristics of my project, RideConnect, and select the most suitable software process model for it, with a written justification backed by a weighted decision matrix.
 
 ### 2.1 Expected outcomes
 
 - Compare classical, evolutionary and agile process models, including models outside the lab manual's list.
 - Identify the project factors that decide which model fits RideConnect.
 - Justify the choice with a weighted decision matrix built in a spreadsheet.
-- Tailor the chosen model to a 4-person student team and map it to Experiments 2 to 10.
-- Set up the team repository and the first product backlog on a team board.
+- Tailor the chosen model to a one-person project and map it to Experiments 2 to 10.
+- Set up the project repository and the first product backlog on a project board.
 
 ## 3. Tools Used
 
@@ -40,7 +40,7 @@ To analyse the characteristics of our team project, RideConnect, and select the 
 
 ## 4. Brief Theory
 
-A software process model is the agreed order of activities a team follows to turn an idea into working software, along with what each activity produces. The model decides when requirements are fixed, when users see the product, how risk is handled and how much is written down. No single model suits every project, so the choice depends on how clear and stable the requirements are, how risky the technology is, how often users can give feedback and how much documentation is needed.
+A software process model is the agreed order of activities a developer or team follows to turn an idea into working software, along with what each activity produces. The model decides when requirements are fixed, when users see the product, how risk is handled and how much is written down. No single model suits every project, so the choice depends on how clear and stable the requirements are, how risky the technology is, how often users can give feedback and how much documentation is needed.
 
 Classical models such as Waterfall and the V-Model run each phase once and in order. They are easy to manage and leave a clear paper trail, but they handle change badly because users only see the product at the end. Evolutionary models deal with uncertainty by building the system in pieces. Incremental delivery ships planned slices of features, prototyping uses quick mock-ups to pin down unclear requirements, and the Spiral model repeats plan-risk-build-evaluate cycles with risk analysis at the centre of every loop.
 
@@ -56,12 +56,13 @@ Agile models go further and treat change as normal. Scrum delivers a working inc
 6. Scored each model from 1 to 5 against each criterion for RideConnect specifically.
 7. Calculated the weighted score of each model in Google Sheets using SUMPRODUCT(weights, scores)/100, checked it by hand and plotted the scores as a bar chart (Section 6.6).
 8. Selected the model with the best score (FDD, 4.10) and wrote the justification (Section 6.7).
-9. Tailored FDD to the team: iteration length, roles, meetings, artefacts for Experiments 2 to 10 and tools (Section 6.8).
-10. Created the GitHub repository, uploaded all files, created the team board with 12 user stories and tagged the final state as exp1-final.
+9. Tailored FDD to a solo developer: iteration length, roles, activities, artefacts for Experiments 2 to 10 and tools (Section 6.8).
+10. Created the GitHub repository, uploaded all files, created the project board with 12 user stories and tagged the final state as exp1-final.
 
 **Deviations from the manual:**
 
-- RideConnect is our own project proposal, not one of the 12 listed projects. The manual allows this if the faculty approves it in Lab 1.
+- RideConnect is my own project proposal, not one of the 12 listed projects. The manual allows this if the faculty approves it in Lab 1.
+- This is a solo project, not a team of four. I hold every role (product owner, architect, quality lead, repository owner), so the roles do not rotate.
 - The shortlist includes two models that are not in the manual's background table (RAD and FDD). FDD scored highest and is the selected model.
 - The board uses the GitHub Kanban template columns (Backlog, Ready, In progress, In review, Done). "Ready" plays the role of the manual's "Sprint" column and holds the features planned for the current iteration.
 
@@ -75,20 +76,13 @@ Agile models go further and treat change as normal. Scrum delivers a working inc
 
 This section follows the report template given in the manual (items 1 to 8), followed by the deliverables.
 
-### 6.1 Project Title, Team Members and Roles
+### 6.1 Project Title, Developer and Roles
 
 Project title: RideConnect - Peer-to-Peer Campus Ride Sharing.
 
-![Figure 2. Team members and roles (Google Sheets)](exp1-process-model/screenshots/t02_team.jpg)
+![Figure 2. Developer and roles - solo project (Google Sheets)](exp1-process-model/screenshots/t02_team.jpg)
 
-*Figure 2. Team members and roles (Google Sheets)*
-
-> **TO DO: Fill in the team table**
->
-> 1. Agree on roles with your team: Product owner, Architect, Quality lead, Scrum master and repository owner (the manual's four roles; they rotate every three experiments).
-> 2. Replace each placeholder row with the member's name, reg. no and role.
-> 3. Make the same change in the Team table of README.md in the repository (open the file on GitHub, click the pencil icon, edit, Commit changes).
-> 4. Add your teammates as collaborators: repository Settings > Collaborators > Add people.
+*Figure 2. Developer and roles - solo project (Google Sheets)*
 
 ### 6.2 Project Description
 
@@ -104,7 +98,7 @@ The system has four human or organisational actors (rider, driver, administrator
 
 ### 6.4 Datasets Identified
 
-RideConnect needs location and trip data to design and test the matcher and the fare split. We will use one dataset of our own and three public ones.
+RideConnect needs location and trip data to design and test the matcher and the fare split. I will use one dataset of my own and three public ones.
 
 ![Figure 4. Datasets identified for RideConnect (Google Sheets)](exp1-process-model/screenshots/t04_datasets.jpg)
 
@@ -116,11 +110,11 @@ RideConnect needs location and trip data to design and test the matcher and the 
 
 *Figure 5. Models considered (Google Sheets)*
 
-V-Model, Prototyping, RUP, XP and Kanban were also looked at but not shortlisted. The V-Model and RUP are too heavy for a 4-person team, prototyping alone does not cover building the full system, XP depends on pair programming which our timetables make hard, and Kanban suits support work more than a new product with a fixed semester.
+V-Model, Prototyping, RUP, XP and Kanban were also looked at but not shortlisted. The V-Model and RUP are too heavy for one person, prototyping alone does not cover building the full system, XP depends on pair programming which needs a second developer, and Kanban suits support work more than a new product with a fixed semester.
 
 ### 6.6 Weighted Decision Matrix
 
-Criteria and weights (agreed by the team, total 100):
+Criteria and weights (total 100):
 
 ![Figure 6. Selection criteria and weights (Google Sheets)](exp1-process-model/screenshots/t06_weights.jpg)
 
@@ -146,7 +140,7 @@ The Google Sheet computes each score with =SUMPRODUCT($B$5:$B$10, C5:C10)/100 an
 
 ### 6.7 Selected Model and Justification
 
-**Selected model: Feature-Driven Development (FDD), weighted score 4.10. Scrum came second with 3.80, a gap of 0.30.**
+**Selected model: Feature-Driven Development (FDD), weighted score 4.10. Scrum came second with 3.70, a gap of 0.40.**
 
 Reasons tied to RideConnect:
 
@@ -154,31 +148,31 @@ Reasons tied to RideConnect:
 2. The risky parts of the system (route matching, payments and SOS) get a design inspection before any code is written and a code inspection before they are merged. That is stronger risk control than Scrum or RAD give, without the heavy risk-analysis cycles of the Spiral model.
 3. Requirements will change after pilot rides. In FDD a change becomes a new or modified feature in the feature list and is planned into the next 2-week iteration, so change is handled without redoing the whole plan.
 4. Features are small (each finishes inside one iteration), so a working piece reaches pilot users every two weeks. Students can try the offer-and-book flow early and their feedback goes back into the feature list.
-5. Progress is measured per feature using six fixed milestones, which makes it easy for the faculty and the team to see how far each part of RideConnect has got at every lab.
+5. Progress is measured per feature using six fixed milestones, which makes it easy for the faculty and me to see how far each part of RideConnect has got at every lab.
 
-Why not Scrum: Scrum is the best at absorbing change and feedback, but it says nothing about modelling or design review. For a course where six of ten experiments are models, and a product with payment and safety features, that gap matters more than the small advantage Scrum has on feedback. We keep two Scrum habits inside FDD: a demo to pilot users at the end of every iteration and a short retrospective.
+Why not Scrum: Scrum is the best at absorbing change and feedback, but it says nothing about modelling or design review, and its roles and daily stand-up assume a team, which is why it scored only 2 on fitting a solo developer. For a course where six of ten experiments are models, and a product with payment and safety features, that gap matters more than the small advantage Scrum has on feedback. I keep two Scrum habits inside FDD: a demo to pilot users at the end of every iteration and a short retrospective.
 
-### 6.8 Tailoring FDD for Our Team
+### 6.8 Tailoring FDD for a Solo Developer
 
 Iteration length: 2 weeks. Iteration 0 (weeks 1 and 2) runs the three project-wide processes once: develop an overall model, build the feature list and plan by feature. A short clickable UI prototype of the booking flow is shown to pilot users in Iteration 0 so the screens are agreed before the build starts. Iterations 1 to 6 repeat design by feature and build by feature for one or two feature sets each.
 
-Roles. FDD roles are mapped onto the four lab roles so nobody holds more than two:
+Roles. FDD is designed for teams, so each role is treated as a hat I wear at a different step rather than a separate person. Pilot users act as domain experts:
 
-![Figure 10. FDD roles mapped to lab roles (Google Sheets)](exp1-process-model/screenshots/t10_roles.jpg)
+![Figure 10. FDD roles for a solo developer (Google Sheets)](exp1-process-model/screenshots/t10_roles.jpg)
 
-*Figure 10. FDD roles mapped to lab roles (Google Sheets)*
+*Figure 10. FDD roles for a solo developer (Google Sheets)*
 
-Meetings (ceremonies):
+Activities (ceremonies). Inspections become self-reviews against a checklist, backed by automated tests:
 
-![Figure 11. Meetings (ceremonies) (Google Sheets)](exp1-process-model/screenshots/t11_meetings.jpg)
+![Figure 11. Activities (ceremonies) for a solo developer (Google Sheets)](exp1-process-model/screenshots/t11_meetings.jpg)
 
-*Figure 11. Meetings (ceremonies) (Google Sheets)*
+*Figure 11. Activities (ceremonies) for a solo developer (Google Sheets)*
 
 ![Figure 12. FDD milestones used to track each feature (Google Sheets)](exp1-process-model/screenshots/t12_milestones.jpg)
 
 *Figure 12. FDD milestones used to track each feature (Google Sheets)*
 
-Artefacts we will produce in Experiments 2 to 10:
+Artefacts I will produce in Experiments 2 to 10:
 
 ![Figure 13. Artefacts for Experiments 2 to 10 (Google Sheets)](exp1-process-model/screenshots/t14_artefacts.jpg)
 
@@ -190,13 +184,13 @@ Artefacts we will produce in Experiments 2 to 10:
 
 Tools: GitHub repository with protected main branch and pull requests, GitHub Projects board, draw.io for diagrams, Modelio for UML, Google Sheets, ProjectLibre, MySQL Workbench, JUnit, Selenium, JMeter and GitHub Actions for CI. Branches are named after the backlog item, for example feature/us-03-book-seat, and commits follow the format docs(exp1): message.
 
-### 6.9 Risks of the Chosen Model and How We Will Reduce Them
+### 6.9 Risks of the Chosen Model and How I Will Reduce Them
 
-![Figure 15. Risks of FDD and how we reduce them (Google Sheets)](exp1-process-model/screenshots/t15_risks.jpg)
+![Figure 15. Risks of FDD and how they are reduced (Google Sheets)](exp1-process-model/screenshots/t15_risks.jpg)
 
-*Figure 15. Risks of FDD and how we reduce them (Google Sheets)*
+*Figure 15. Risks of FDD and how they are reduced (Google Sheets)*
 
-### 6.10 Team Board and First Product Backlog
+### 6.10 Project Board and First Product Backlog
 
 The board is a GitHub Project linked to the repository, with columns Backlog, Ready, In progress, In review and Done. Each user story is a GitHub issue (#1 to #12) and also an FDD feature.
 
@@ -223,7 +217,7 @@ This is the first experiment, so there are no earlier outputs to check against. 
 
 ## 8. Result
 
-The characteristics of RideConnect, a peer-to-peer campus ride sharing system, were analysed on six factors, and six process models were compared with a weighted decision matrix. Feature-Driven Development scored highest (4.10 out of 5, ahead of Scrum at 3.80) because RideConnect has a clear domain to model, risky features that need design and code inspection, and a lab that produces UML models in most experiments. FDD was tailored to a 4-person team with 2-week iterations, mapped roles, a fixed set of meetings and a plan of artefacts for Experiments 2 to 10. The repository, the Google Sheets workbook with every table and the score chart, a sample dataset and a team board with 12 user stories were created and tagged as exp1-final.
+The characteristics of RideConnect, a peer-to-peer campus ride sharing system, were analysed on six factors, and six process models were compared with a weighted decision matrix. Feature-Driven Development scored highest (4.10 out of 5, ahead of Scrum at 3.70) because RideConnect has a clear domain to model, risky features that need design and code inspection, and a lab that produces UML models in most experiments. FDD was tailored to a solo developer with 2-week iterations, roles worn as hats, self-review inspections backed by automated tests and a plan of artefacts for Experiments 2 to 10. The repository, the Google Sheets workbook with every table and the score chart, a sample dataset and a project board with 12 user stories were created and tagged as exp1-final.
 
 ## 9. Repository Link and Tag
 
@@ -239,7 +233,7 @@ Tables and chart (Google Sheets copy): docs/exp1-process-model/rideconnect-exp1-
 
 Desktop screenshots: docs/exp1-process-model/screenshots/
 
-Team board: https://github.com/users/SOMASEKAR17/projects/1
+Project board: https://github.com/users/SOMASEKAR17/projects/1
 
 ## 10. AI-Use Declaration
 
@@ -282,7 +276,7 @@ Test-first development catches defects as code is written, pair programming give
 
 **Q8. Can a team combine two process models? Give an example.**
 
-Yes. We use FDD with two Scrum practices added: an end-of-iteration demo to users and a retrospective. Another common example is Scrum with a prototyping Sprint 0.
+Yes. RideConnect uses FDD with two Scrum practices added: an end-of-iteration demo to users and a retrospective. Another common example is Scrum with a prototyping Sprint 0.
 
 **Q9. (Extra) What are the five processes of FDD?**
 
@@ -292,10 +286,9 @@ Develop an overall model, build a feature list, plan by feature, design by featu
 
 > **TO DO: Finish these steps yourself**
 >
-> 1. Fill in every [PLACEHOLDER] in this record: lab slot, Word version, team table (Section 6.1), faculty approval (Section 5) and the AI-use declaration (Section 10).
-> 2. Update README.md on GitHub with the team table (open the file, pencil icon, edit, Commit changes).
-> 3. Upload the edited record: in the repository open docs/exp1-process-model/, choose Add file > Upload files, drop the new exp1-process-model.docx, and commit with the message "docs(exp1): final record".
-> 4. Move the exp1-final tag to the latest commit so the faculty sees the final version: open Releases, edit the "Experiment 1" release, delete it together with its tag (Releases > ... > Delete, then Tags > exp1-final > Delete), then Draft a new release with tag exp1-final on main.
-> 5. Open the team board (Projects tab of the repository) and check that all 12 stories show; US-09 and US-02 should sit in Ready for Iteration 1 (drag a card to move it).
-> 6. The board is private when created. So the faculty can open it: on the board click the ... menu (top right) > Settings > Danger zone > Visibility > Public.
-> 7. Print or export the record to PDF if your faculty wants a printed copy (File > Save as > PDF in Word).
+> 1. Fill in every [PLACEHOLDER] in this record: lab slot, Word version, faculty approval (Section 5) and the AI-use declaration (Section 10).
+> 2. Upload the edited record: in the repository open docs/exp1-process-model/, choose Add file > Upload files, drop the new exp1-process-model.docx, and commit with the message "docs(exp1): final record".
+> 3. Move the exp1-final tag to the latest commit so the faculty sees the final version: open Releases, edit the "Experiment 1" release, delete it together with its tag (Releases > ... > Delete, then Tags > exp1-final > Delete), then Draft a new release with tag exp1-final on main.
+> 4. Open the project board (Projects tab of the repository) and check that all 12 stories show; US-09 and US-02 should sit in Ready for Iteration 1 (drag a card to move it).
+> 5. The board is private when created. So the faculty can open it: on the board click the ... menu (top right) > Settings > Danger zone > Visibility > Public.
+> 6. Print or export the record to PDF if your faculty wants a printed copy (File > Save as > PDF in Word).
