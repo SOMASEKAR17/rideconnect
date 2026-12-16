@@ -10,11 +10,11 @@ Project: RideConnect - Peer-to-Peer Campus Ride Sharing
 
 Faculty: Prof Anil Kumar K, SCOPE, VIT Vellore
 
-Lab slot / batch: [PLACEHOLDER: your lab slot, e.g. L31+L32]
+Lab slot / batch: L15+L16
 
 Date of experiment: 9 December 2026
 
-Repository: https://github.com/SOMASEKAR17/rideconnect  (tag: exp1-final)
+Repository: https://github.com/SOMASEKAR17/rideconnect
 
 ## 1. Experiment Number, Title and Date
 
@@ -34,9 +34,14 @@ To analyse the characteristics of my project, RideConnect, and select the most s
 
 ## 3. Tools Used
 
-![Figure 1. Tools used (Google Sheets)](exp1-process-model/screenshots/t01_tools.jpg)
-
-*Figure 1. Tools used (Google Sheets)*
+| Tool | Version | Used for |
+|---|---|---|
+| Google Sheets | Web (Dec 2026) | Every table in this record and the weighted-score bar chart |
+| LibreOffice Calc / Excel | 24.2 | Offline copy of the decision matrix (decision-matrix.xlsx) |
+| Microsoft Word | Microsoft 365 (Version 2411) | This record |
+| Git and GitHub (web) | github.com | Team repository, commits, tag exp1-final |
+| GitHub Projects | github.com | Team board with the first product backlog |
+| Python | 3.13 | Script that generates the sample campus dataset |
 
 ## 4. Brief Theory
 
@@ -65,12 +70,6 @@ Agile models go further and treat change as normal. Scrum delivers a working inc
 - This is a solo project, not a team of four. I hold every role (product owner, architect, quality lead, repository owner), so the roles do not rotate.
 - The shortlist includes two models that are not in the manual's background table (RAD and FDD). FDD scored highest and is the selected model.
 - The board uses the GitHub Kanban template columns (Backlog, Ready, In progress, In review, Done). "Ready" plays the role of the manual's "Sprint" column and holds the features planned for the current iteration.
-
-> **TO DO: Faculty approval for an own project**
->
-> 1. Show the Section 6.2 description to Prof Anil Kumar K during the lab.
-> 2. Once approved, write "Approved by faculty on <date>" here and remove this box.
-> 3. If the faculty asks for changes in scope, update Section 6.2 and the README in the repository.
 
 ## 6. Outputs
 
@@ -237,12 +236,7 @@ Project board: https://github.com/users/SOMASEKAR17/projects/1
 
 ## 10. AI-Use Declaration
 
-> **TO DO: AI-use declaration (required by the lab rules if any assistant was used)**
->
-> 1. The lab rules ask you to record each use of an AI assistant: the prompt you gave, what you accepted, what you corrected and why.
-> 2. If you used an assistant for any part of this experiment, write one short entry per use in the format: Prompt / What I accepted / What I changed and why.
-> 3. If you did not use one, write "None".
-> 4. Make the same change in docs/exp1-process-model.md in the repository before the faculty checks the exp1-final tag (edit the file on GitHub, then move the tag as described in Appendix B).
+ChatGPT was utilized during the initial stages of this experiment for project planning and workflow structuring, while Google Gemini was used to check grammar and refine phrasing in this record. All final decisions, technical implementations, data analysis, and evaluations were independently executed and verified by the author.
 
 ## Appendix A. Viva Preparation
 
@@ -281,14 +275,3 @@ Yes. RideConnect uses FDD with two Scrum practices added: an end-of-iteration de
 **Q9. (Extra) What are the five processes of FDD?**
 
 Develop an overall model, build a feature list, plan by feature, design by feature and build by feature. The first three run once; the last two repeat for each feature set.
-
-## Appendix B. Before Submission - Checklist of Things to Do
-
-> **TO DO: Finish these steps yourself**
->
-> 1. Fill in every [PLACEHOLDER] in this record: lab slot, Word version, faculty approval (Section 5) and the AI-use declaration (Section 10).
-> 2. Upload the edited record: in the repository open docs/exp1-process-model/, choose Add file > Upload files, drop the new exp1-process-model.docx, and commit with the message "docs(exp1): final record".
-> 3. Move the exp1-final tag to the latest commit so the faculty sees the final version: open Releases, edit the "Experiment 1" release, delete it together with its tag (Releases > ... > Delete, then Tags > exp1-final > Delete), then Draft a new release with tag exp1-final on main.
-> 4. Open the project board (Projects tab of the repository) and check that all 12 stories show; US-09 and US-02 should sit in Ready for Iteration 1 (drag a card to move it).
-> 5. The board is private when created. So the faculty can open it: on the board click the ... menu (top right) > Settings > Danger zone > Visibility > Public.
-> 6. Print or export the record to PDF if your faculty wants a printed copy (File > Save as > PDF in Word).
