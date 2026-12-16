@@ -1,4 +1,4 @@
-"""Generate a small synthetic dataset for PeerRide.
+"""Generate a small synthetic dataset for RideConnect.
 
 Places are approximate coordinates of common trips from VIT Vellore.
 The data is made up and is only meant for testing matching and fare-split logic.

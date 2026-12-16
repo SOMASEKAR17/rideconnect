@@ -1,4 +1,4 @@
-# Data for PeerRide
+# Data for RideConnect
 
 ## Sample campus dataset (in this folder)
 
@@ -14,7 +14,7 @@ Regenerate with `python generate_sample_data.py` (fixed seed, so the output is t
 
 ## Public datasets we plan to use
 
-| Dataset | Source | Use in PeerRide |
+| Dataset | Source | Use in RideConnect |
 |---|---|---|
 | OpenStreetMap extract, India Southern Zone (.osm.pbf) | download.geofabrik.de/asia/india.html | road network around Vellore for routing, distance and detour checks |
 | Chicago Transportation Network Providers - Trips | data.cityofchicago.org | real rideshare trips including shared/pooled trips, to test matching and fare split |
