@@ -11,3 +11,6 @@ PNG exports used in the report. Each one carries the student name and reg. no. a
 | fig5_tailored_fdd.png | FDD tailored for PeerRide |
 | fig6_iteration_plan.png | Iteration plan for the semester |
 | fig7_matrix_spreadsheet.png | Decision matrix in LibreOffice Calc |
+| fig8_team_board.png | Team board on GitHub Projects |
+| fig9_backlog_issues.png | User stories as GitHub issues |
+| fig10_github_repository.png | Repository home page |
